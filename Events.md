@@ -1,0 +1,1 @@
+An app where people can add and find local events.
