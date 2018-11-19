@@ -26,9 +26,9 @@ All quests are in context with the emotion of the map where you find it.
 Any requirement to travel to another area in a quest has an emotional meaning,
 a quest coming from one emotional state finds the solution in other emotions.
 
-Progression:
+## Progression
 Follow a natural life progression
-Womb:
-The tit:
+
+### Start
 A safe starting area where you are guided and everything you need is
 provided. You have to leave this place and can never return. 
