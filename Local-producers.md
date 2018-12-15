@@ -32,3 +32,6 @@ Introducing something new or just want to invite your customers for a little par
 ### Ratings
 
 ### Certifications
+
+### Monetization
+Let producers pay what they want. Highest paying gets shown first in list of local producers. We do not show ads and only local producers can be listed.
