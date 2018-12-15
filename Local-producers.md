@@ -20,6 +20,15 @@ The producer may show on their page where and when you can pick up your orders. 
 
 ### Markets
 
+### Work
+A producer may need some extra hands. Why not post an ad on this service. Anyone willing to help out can submit their interest and chat with the producer to sort out the details.
+
+### Education
+A producer may have the inclination to share their skills. They can put up courses on offer and anyone interested can chat.
+
+### Events
+Introducing something new or just want to invite your customers for a little party. Post events here.
+
 ### Ratings
 
 ### Certifications
