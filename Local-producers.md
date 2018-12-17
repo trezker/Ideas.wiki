@@ -19,6 +19,7 @@ Instead we want customers and producers to meet and conclude their business in p
 The producer may show on their page where and when you can pick up your orders. Or you can agree on delivery in the communication page.
 
 ### Markets
+If a group of producers want to cooperate they can create a market. Markets can be found from the main list and when you look at a market page it has its own presentation and list the participating producers. A market has its own administrators, delivery information and chat.
 
 ### Work
 A producer may need some extra hands. Why not post an ad on this service. Anyone willing to help out can submit their interest and chat with the producer to sort out the details.
