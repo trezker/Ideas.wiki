@@ -13,7 +13,7 @@ You also have a communication page where you can talk to producers if you have q
 This page not only shows what you've been talking about, it also shows when you add or change orders so you can use such events for context.
 
 ### Elevator pitch
-[name] is a platform where small local producers can connect with customers. It's for the hobbyist and the side business. It's for people who want to support local budding entrepreneurs.
+[name] is a platform where small local producers can connect with customers. It's for the hobbyist, the side business and people who want to support local budding entrepreneurs. It encourages a personal touch by helping producers and costumers meet face to face.
 
 ### Deliveries
 This service is not intended to be like other web shops. You don't just pay online and get things delivered by a third party. 
