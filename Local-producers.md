@@ -12,6 +12,9 @@ You can filter by producer to manage your shopping.
 You also have a communication page where you can talk to producers if you have questions or anything to discuss.
 This page not only shows what you've been talking about, it also shows when you add or change orders so you can use such events for context.
 
+### Elevator pitch
+[name] is a platform where small local producers can connect with customers. It's for the hobbyist and the side business. It's for people who want to support local budding entrepreneurs.
+
 ### Deliveries
 This service is not intended to be like other web shops. You don't just pay online and get things delivered by a third party. 
 Instead we want customers and producers to meet and conclude their business in person, eye to eye, in order to build more personal relationships.
