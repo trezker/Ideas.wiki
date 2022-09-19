@@ -1,0 +1,3 @@
+Handling mouse input on 3D surface GUI
+I'm thinking of a 2D GUI that's place on a surface in a 3D world. The player can interact with it while standing at an angle, maybe aiming at and pushing button on the fly. Or activating GUI mode, locking the player view and using mouse input but the GUI is still angled.
+The 3D surface would be used to translate coordinates into 2D so the GUI can be handled as a regular 2D GUI.
